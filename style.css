@@ -1,0 +1,236 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #1a202c;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.hidden {
+    display: none;
+}
+
+.bg-light {
+    background-color: #f9fafb;
+}
+
+.header-sticky {
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    position: relative;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #3b82f6;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4b5563;
+    transition: color 0.2s ease-in-out;
+}
+
+.nav-links a:hover {
+    color: #3b82f6;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #374151;
+}
+
+.menu-toggle svg {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.mobile-menu {
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+}
+
+.mobile-menu a {
+    display: block;
+    padding: 0.75rem 1rem;
+    text-decoration: none;
+    color: #374151;
+}
+
+.mobile-menu a:hover {
+    background-color: #f3f4f6;
+}
+
+.hero-section {
+    min-height: calc(100vh - 68px); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f9fafb;
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+.hero-content {
+    max-width: 56rem;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #1a202c;
+}
+
+.hero-content p {
+    margin-top: 1rem;
+    font-size: 1.125rem;
+    color: #4b5563;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 2rem;
+    background-color: #3b82f6;
+    color: #ffffff;
+    padding: 0.75rem 2rem;
+    border-radius: 0.5rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #2563eb;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+}
+
+.placeholder-section {
+    padding: 5rem 1rem;
+    text-align: center;
+}
+
+.placeholder-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.placeholder-section p {
+    max-width: 42rem;
+    margin: 0 auto;
+    color: #4b5563;
+}
+
+footer {
+    background-color: #1f2937;
+    color: #9ca3af;
+    padding: 3rem 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.copyright {
+    text-align: center;
+    flex-basis: 100%;
+}
+
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    flex-basis: 100%;
+    justify-content: center;
+}
+
+.social-links a {
+    color: #9ca3af;
+    transition: color 0.2s ease-in-out;
+}
+
+.social-links a:hover {
+    color: #ffffff;
+}
+
+.social-links svg {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.25rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 576px) {
+    .footer-container {
+        flex-direction: row;
+    }
+    
+    .copyright {
+        text-align: left;
+        flex-basis: auto;
+    }
+    
+    .social-links {
+        flex-basis: auto;
+        justify-content: flex-end;
+    }
+}
